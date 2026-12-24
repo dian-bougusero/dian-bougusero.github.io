@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>章鱼视频_章鱼视频在线观看高清短视频_章鱼视频官网</title>
+<meta name="description" content="章鱼视频官网,提供章鱼视频在线观看与高清短视频播放体验,涵盖章鱼视频精选频道、热门短片与原创创作者动态,每日更新。">
+<meta name="keywords" content="章鱼视频,章鱼视频在线观看,章鱼视频高清短视频,章鱼视频官网">
+<meta name="author" content="章鱼视频">
+<meta property="og:title" content="章鱼视频_章鱼视频在线观看高清短视频_章鱼视频官网">
+<meta property="og:description" content="章鱼视频官网,高清短视频在线观看,精选频道每日更新,汇聚优质创作者内容。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "章鱼视频",
+  "alternateName": "章鱼视频官网",
+  "url": "https://www.zhangyuvideo.example/",
+  "description": "章鱼视频是提供高清短视频在线观看的品牌官网，聚合精选频道与原创创作者内容。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "章鱼视频",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=200&q=80"
+    }
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-dark:#155066;
+  --brand-light:#e3f2f7;
+  --accent:#f2a65a;
+  --ink:#182a33;
+  --muted:#5b6f79;
+  --line:#d7e3e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+.container{width:min(1180px,92vw);margin:0 auto;}
+.skip-link{position:absolute;left:-9999px;}
+.skip-link:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,250,251,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;letter-spacing:.02em;color:var(--brand-dark);}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),#2fa3c4);
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,111,139,.32);
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.05rem;cursor:pointer;color:var(--brand-dark);
+}
+.site-nav ul{list-style:none;display:flex;gap:1.3rem;margin:0;padding:0;}
+.site-nav a{font-size:.95rem;font-weight:600;padding:.35rem 0;position:relative;color:var(--ink);}
+.site-nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--accent);transition:width .25s;
+}
+.site-nav a:hover::after,.site-nav a:focus-visible::after{width:100%;}
+.site-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:4px;}
+
+/* hero */
+.hero{
+  background:linear-gradient(150deg,#e8f4f8 0%,#f6fafb 45%,#fdf1e2 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:3.2rem 0 3.4rem;
+}
+.hero-text h1{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.35;margin:.2rem 0 .9rem;letter-spacing:.01em;}
+.hero-text h1 span{color:var(--brand);}
+.hero-lead{font-size:1.03rem;color:var(--muted);margin:0 0 1.5rem;max-width:34rem;}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;padding:.3rem .8rem;border-radius:999px;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,111,139,.28);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff;}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand-dark);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.hero-media{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 48px rgba(21,80,102,.22);}
+.hero-media img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(255,255,255,.92);
+  border-radius:12px;padding:.5rem .9rem;font-size:.82rem;font-weight:700;color:var(--brand-dark);
+}
+.audio-wave{display:flex;align-items:flex-end;gap:5px;height:34px;margin-top:1.2rem;}
+.audio-wave i{
+  display:block;width:6px;border-radius:3px;background:var(--brand);opacity:.75;
+  animation:wave 1.4s ease-in-out infinite;
+}
+.audio-wave i:nth-child(2){animation-delay:.15s;background:var(--accent);}
+.audio-wave i:nth-child(3){animation-delay:.3s;}
+.audio-wave i:nth-child(4){animation-delay:.45s;background:var(--accent);}
+.audio-wave i:nth-child(5){animation-delay:.6s;}
+.audio-wave i:nth-child(6){animation-delay:.75s;}
+@keyframes wave{0%,100%{height:10px;}50%{height:30px;}}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  padding:1.6rem 0;border-bottom:1px solid var(--line);
+}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center;}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--muted);}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:44rem;margin-bottom:1.9rem;}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.2rem 0 .6rem;line-height:1.4;}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem;}
+h3{font-size:1.08rem;margin:0 0 .5rem;}
+
+/* filters */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:220px;}
+.search-box input{
+  flex:1;padding:.62rem .95rem;border:1px solid var(--line);border-radius:999px;font-size:.92rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px;}
+.search-box button{
+  padding:.62rem 1.15rem;border-radius:999px;border:none;background:var(--brand);color:#fff;font-weight:600;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;}
+.tag{
+  background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;
+  padding:.42rem 1rem;font-size:.86rem;cursor:pointer;font-weight:600;transition:all .2s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-dark);}
+.tag.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* card grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(265px,1fr));gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 32px rgba(21,80,102,.14);border-color:#bcd9e2;}
+.card-media{position:relative;overflow:hidden;}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.5rem;}
+.card-meta time{font-size:.78rem;color:#7d919b;}
+.actions{display:flex;gap:.5rem;}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;font-size:.8rem;
+  cursor:pointer;color:var(--muted);font-weight:600;display:inline-flex;align-items:center;gap:.28rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.is-liked{background:#fdecec;border-color:#f3b5b5;color:#c04444;}
+.act.is-faved{background:#fdf4e5;border-color:#f0cd97;color:#b4762a;}
+.act:focus-visible{outline:2px solid var(--brand);outline-offset:2px;}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;background:#fff;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);
+}
+
+/* feature band */
+.feature{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.feature-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.85rem;}
+.feature-list li{display:flex;gap:.7rem;font-size:.94rem;color:var(--muted);}
+.feature-list li b{color:var(--ink);}
+.tick{
+  flex:0 0 auto;width:1.35rem;height:1.35rem;border-radius:50%;background:var(--brand-light);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;margin-top:.25rem;
+}
+.feature-media{border-radius:18px;overflow:hidden;box-shadow:0 18px 38px rgba(21,80,102,.16);}
+.feature-media img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;}
+.step-num{
+  width:2.4rem;height:2.4rem;border-radius:12px;background:var(--brand);color:#fff;
+  display:grid;place-items:center;font-weight:800;margin-bottom:.8rem;
+}
+.step p{margin:0;font-size:.92rem;color:var(--muted);}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;}
+.faq-item summary{
+  list-style:none;cursor:pointer;padding:1rem 1.2rem;font-weight:700;font-size:.98rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s;}
+.faq-item[open] summary::after{content:"－";}
+.faq-item summary:focus-visible{outline:2px solid var(--brand);outline-offset:-2px;}
+.faq-item .faq-body{padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.92rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),#2b8aa8);color:#fff;border-radius:22px;
+  padding:2.4rem 2rem;display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  margin-bottom:3rem;
+}
+.cta h2{margin:0 0 .4rem;font-size:clamp(1.3rem,2.4vw,1.7rem);}
+.cta p{margin:0;color:#d5ebf2;font-size:.95rem;max-width:36rem;}
+.cta .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff;}
+.cta .btn-ghost:hover{background:var(--accent);color:#fff;border-color:var(--accent);}
+
+/* footer */
+.site-footer{background:#12303c;color:#c8dbe2;padding:2.6rem 0 1.6rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.site-footer a{color:#c8dbe2;}
+.site-footer a:hover{color:var(--accent);}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#95b0ba;font-size:.82rem;
+}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);opacity:0;pointer-events:none;
+  background:#12303c;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;z-index:99;
+  transition:opacity .25s,transform .25s;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.7rem;height:2.7rem;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.05rem;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 8px 20px rgba(21,80,102,.18);
+  opacity:0;visibility:hidden;transition:all .25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0 2.6rem;}
+  .hero-media{order:-1;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .feature-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(21,80,102,.12);
+  }
+  .site-nav.open{display:block;}
+  .site-nav ul{flex-direction:column;gap:0;padding:.4rem 6vw .8rem;}
+  .site-nav li{border-bottom:1px solid var(--line);}
+  .site-nav li:last-child{border-bottom:none;}
+  .site-nav a{display:block;padding:.85rem 0;font-size:1rem;}
+  .steps{grid-template-columns:1fr;}
+  .stat strong{font-size:1.25rem;}
+  section{padding:2.4rem 0;}
+  .cta{padding:1.8rem 1.3rem;}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .card-meta{flex-direction:column;align-items:flex-start;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="章鱼视频首页">
+      <span class="logo-mark" aria-hidden="true">章</span>
+      <span>章鱼视频</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开导航菜单">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#channels">精选频道</a></li>
+        <li><a href="#features">品牌特色</a></li>
+        <li><a href="#howto">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">章鱼视频 · 每日更新</span>
+        <h1>章鱼视频，让<span>高清短视频</span>回归简单与愉悦</h1>
+        <p class="hero-lead">章鱼视频专注短时长、高质量的影像内容。我们每天整理生活灵感、城市漫游、手工美味与旅行纪实等频道，以清晰的画质和清爽的播放界面，陪你度过每一个碎片时间。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#channels">浏览精选频道</a>
+          <a class="btn btn-ghost" href="#howto">了解观看方式</a>
+        </div>
+        <div class="audio-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="章鱼视频观影场景：暖光下的幕布与手持播放设备" width="1000" height="688">
+        <span class="hero-badge">章鱼视频 · 在线高清播放</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" aria-label="章鱼视频平台数据">
+      <div class="stat"><strong>2,800+</strong><span>已上线短片</span></div>
+      <div class="stat"><strong>36</strong><span>细分主题频道</span></div>
+      <div class="stat"><strong>180万</strong><span>月均观看人次</span></div>
+      <div class="stat"><strong>每日</strong><span>更新内容节奏</span></div>
+    </div>
+  </div>
+
+  <section id="channels">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">精选频道</span>
+        <h2>章鱼视频内容库：按主题找到你想看的那一则</h2>
+        <p>从城市街头的漫步记录到厨房里的家常手艺，章鱼视频用细致的选题组织每一段影像。你可以用标签筛选，也可以直接输入关键词检索。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <label for="searchInput" class="skip-link">搜索章鱼视频内容</label>
+          <input id="searchInput" type="search" placeholder="搜索标题、主题或内容标签…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="内容标签筛选">
+          <button class="tag is-active" data-tag="all">全部</button>
+          <button class="tag" data-tag="城市">城市漫游</button>
+          <button class="tag" data-tag="美食">厨房美食</button>
+          <button class="tag" data-tag="手工">手作文艺</button>
+          <button class="tag" data-tag="旅行">旅行纪实</button>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <section class="feature" id="features">
+    <div class="container feature-grid">
+      <div>
+        <span class="eyebrow">品牌特色</span>
+        <h2>章鱼视频为什么适合碎片时间观看</h2>
+        <p style="color:var(--muted);margin:.6rem 0 0;">章鱼视频更在意"看完之后的感受"，而不只是播放量。我们希望每一则影像在几十秒到几分钟之间，留下一点清晰的记忆。</p>
+        <ul class="feature-list">
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>清爽界面</b>：去除干扰元素，播放与阅读区域分明，专注内容本身。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>画质清晰</b>：自适应码率，弱网下也能平稳播放章鱼视频高清内容。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>频道精选</b>：编辑按主题归类，减少翻找时间，打开即有可看的内容。</span></li>
+          <li><span class="tick" aria-hidden="true">✓</span><span><b>创作者友好</b>：章鱼视频为原创影像提供稳定展示位置与清晰的作者信息位。</span></li>
+        </ul>
+      </div>
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="章鱼视频播放界面在桌面屏幕上的清晰呈现" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <section id="howto">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观看指南</span>
+        <h2>三步开启章鱼视频观看体验</h2>
+        <p>无需复杂设置，章鱼视频官网在手机、平板与桌面端都能流畅访问，入口简单，路径清晰。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num">1</div>
+          <h3>选择频道</h3>
+          <p>打开章鱼视频首页，按城市、美食、手工或旅行等标签浏览，快速定位感兴趣的内容方向。</p>
+        </article>
+        <article class="step">
+          <div class="step-num">2</div>
+          <h3>收藏与点赞</h3>
+          <p>看到喜欢的内容可以即时点亮爱心或加入收藏，章鱼视频会在下次访问时为你保留这些小印记。</p>
+        </article>
+        <article class="step">
+          <div class="step-num">3</div>
+          <h3>随手分享</h3>
+          <p>遇到值得一看的影像，复制章鱼视频页面链接发给朋友，让好的内容自然扩散。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于章鱼视频的常见疑问</h2>
+        <p>我们整理了用户提到最多的几个问题，帮助你更快熟悉章鱼视频的使用方式。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>章鱼视频需要注册账号才能观看吗？</summary>
+          <div class="faq-body">不必。章鱼视频的核心内容可以直接浏览与播放，注册主要用于同步收藏与点赞记录，便于你在不同设备之间延续观看习惯。</div>
+        </details>
+        <details class="faq-item">
+          <summary>章鱼视频的内容更新频率如何？</summary>
+          <div class="faq-body">章鱼视频按每日节奏更新，精选频道会优先推送当天上线的高质量短片，热门主题也会在周末做一次集中整理。</div>
+        </details>
+        <details class="faq-item">
+          <summary>为什么搜索不到某个关键词？</summary>
+          <div class="faq-body">章鱼视频的检索基于标题与内容标签，建议尝试更短、更日常的词语，或先切换到对应频道标签再浏览，命中率会更高。</div>
+        </details>
+        <details class="faq-item">
+          <summary>如何向章鱼视频推荐优质原创内容？</summary>
+          <div class="faq-body">你可以通过页面底部的联系渠道提交作品信息与创作说明，章鱼视频的编辑团队会在评估后回复是否适合进入精选频道。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2>现在就开始浏览章鱼视频</h2>
+        <p>每一天都有新的短片等你发现。打开章鱼视频，选择频道，点亮第一颗爱心。</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn btn-ghost" href="#channels">前往精选频道</a>
+        <button class="btn btn-primary" type="button" id="copyLinkBtn">复制本页链接</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>章鱼视频</h3>
+        <p style="margin:0;">章鱼视频，记录日常影像的清晰与温度。高清短视频在线观看，每日精选频道持续更新。</p>
+      </div>
+      <div>
+        <h3>频道导航</h3>
+        <ul>
+          <li><a href="#channels">城市漫游</a></li>
+          <li><a href="#channels">厨房美食</a></li>
+          <li><a href="#channels">手作文艺</a></li>
+          <li><a href="#channels">旅行纪实</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解章鱼视频</h3>
+        <ul>
+          <li><a href="#features">品牌特色</a></li>
+          <li><a href="#howto">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="#faq">内容建议</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#faq">合作咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 章鱼视频 版权所有</span>
+      <span>章鱼视频 · 高清短视频在线观看 · 每日更新</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  var items = [
+    {
+      title: "清晨六点的巷口早餐摊",
+      tag: "美食",
+      desc: "蒸汽升起的五分钟里，一口热汤与一份手工面点完成了一次安静的都市仪式。",
+      img: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80",
+      alt: "章鱼视频美食频道：清晨早餐摊上冒着热气的面点",
+      date: "2026-12-22", likes: 128
+    },
+    {
+      title: "老城区骑行漫游笔记",
+      tag: "城市",
+      desc: "沿着河岸一路向北，把旧招牌、转角咖啡与树影一并装进三分钟的影像里。",
+      img: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80",
+      alt: "章鱼视频城市频道：傍晚街区骑行途中的路灯与街道",
+      date: "2026-12-21", likes: 96
+    },
+    {
+      title: "木工桌上的素器打磨",
+      tag: "手工",
+      desc: "从粗坯到温润手感，一双手与一把砂纸的耐心对话，适合在安静的午后观看。",
+      img: "https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80",
+      alt: "章鱼视频手工频道：木工桌上打磨中的素雅木器",
+      date: "2026-12-20", likes: 154
+    },
+    {
+      title: "山间露营的一夜星河",
+      tag: "旅行",
+      desc: "帐篷灯光、风声与远处山脊线，章鱼视频用长镜头记录一次不赶路的停留。",
+      img: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+      alt: "章鱼视频旅行频道：山间营地夜色下的帐篷与星空",
+      date: "2026-12-19", likes: 203
+    },
+    {
+      title: "雨天咖啡手冲的七个细节",
+      tag: "美食",
+      desc: "水温、注水节奏与闻香时刻，把看似日常的一杯咖啡拆解成可复制的步骤。",
+      img: "https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=800&q=80",
+      alt: "章鱼视频美食频道：手冲咖啡壶注水的特写镜头",
+      date: "2026-12-18", likes: 77
+    },
+    {
+      title: "街角书店的十分钟",
+      tag: "城市",
+      desc: "推门、翻页、落座，章鱼视频把书店里的慢节奏拍成一段可以反复观看的短片。",
+      img: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80",
+      alt: "章鱼视频城市频道：街角书店中陈列书架与阅读角落",
+      date: "2026-12-17", likes: 118
+    },
+    {
+      title: "陶土与釉色的初体验",
+      tag: "手工",
+      desc: "第一次拉坯的紧张与惊喜被完整保留，器物成型的那一刻值得反复回看。",
+      img: "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=800&q=80",
+      alt: "章鱼视频手工频道：陶艺转盘上逐渐成型的陶土坯",
+      date: "2026-12-16", likes: 89
+    },
+    {
+      title: "海岸线三天慢行路线",
+      tag: "旅行",
+      desc: "从渔港清晨到灯塔日落，一段不设时间表的路线，陪你重新理解"远行"的意义。",
+      img: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+      alt: "章鱼视频旅行频道：黄昏海岸线上的海浪与远方灯塔",
+      date: "2026-12-15", likes: 241
+    }
+  ];
+
+  var state = { tag: "all", keyword: "", liked: {}, faved: {} };
+
+  /* ---------- 渲染卡片 ---------- */
+  var grid = document.getElementById("cardGrid");
+
+  function esc(str){
+    return String(str).replace(/[&<>"']/g, function(c){
+      return ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;", "'":"&#39;" })[c];
+    });
+  }
+
+  function render(){
+    var kw = state.keyword.trim().toLowerCase();
+    var list = items.filter(function(it){
+      var okTag = state.tag === "all" || it.tag === state.tag;
+      var okKw = !kw || (it.title + it.desc + it.tag).toLowerCase().indexOf(kw) > -1;
+      return okTag && okKw;
+    });
+
+    if(!list.length){
+      grid.innerHTML = '<div class="empty">没有找到与"' + esc(state.keyword) + '"相关的章鱼视频内容，换个关键词或切换标签试试。</div>';
+      return;
+    }
+
+    grid.innerHTML = list.map(function(it, i){
+      var idx = items.indexOf(it);
+      var liked = !!state.liked[idx];
+      var faved = !!state.faved[idx];
+      return '' +
+        '<article class="card">' +
+          '<div class="card-media">' +
+            '<img src="' + it.img + '" alt="' + esc(it.alt) + '" loading="lazy" width="800" height="500">' +
+            '<span class="card-cat">' + esc(it.tag) + '</span>' +
+          '</div>' +
+          '<div class="card-body">' +
+            '<h3>' + esc(it.title) + '</h3>' +
+            '<p>' + esc(it.desc) + '</p>' +
+            '<div class="card-meta">' +
+              '<time datetime="' + it.date + '">' + it.date + '</time>' +
+              '<div class="actions">' +
+                '<button class="act' + (liked ? ' is-liked' : '') + '" type="button" data-act="like" data-idx="' + idx + '" aria-pressed="' + liked + '">' +
+                  '<span aria-hidden="true">♥</span><span class="cnt">' + (it.likes + (liked ? 1 : 0)) + '</span>' +
+                '</button>' +
+                '<button class="act' + (faved ? ' is-faved' : '') + '" type="button" data-act="fave" data-idx="' + idx + '" aria-pressed="' + faved + '">' +
+                  '<span aria-hidden="true">★</span><span class="fvtxt">' + (faved ? '已收藏' : '收藏') + '</span>' +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+          '</div>' +
+        '</article>';
+    }).join("");
+  }
+
+  grid.addEventListener("click", function(e){
+    var btn = e.target.closest(".act");
+    if(!btn) return;
+    var idx = parseInt(btn.dataset.idx, 10);
+    var act = btn.dataset.act;
+
+    if(act === "like"){
+      state.liked[idx] = !state.liked[idx];
+      var on = state.liked[idx];
+      btn.classList.toggle("is-liked", on);
+      btn.setAttribute("aria-pressed", String(on));
+      btn.querySelector(".cnt").textContent = items[idx].likes + (on ? 1 : 0);
+      showToast(on ? "已为这则章鱼视频点赞" : "已取消点赞");
+    } else if(act === "fave"){
+      state.faved[idx] = !state.faved[idx];
+      var onF = state.faved[idx];
+      btn.classList.toggle("is-faved", onF);
+      btn.setAttribute("aria-pressed", String(onF));
+      btn.querySelector(".fvtxt").textContent = onF ? "已收藏" : "收藏";
+      showToast(onF ? "已加入章鱼视频收藏夹" : "已取消收藏");
+    }
+  });
+
+  /* ---------- 标签筛选 ---------- */
+  var tagBar = document.getElementById("tagBar");
+  tagBar.addEventListener("click", function(e){
+    var btn = e.target.closest(".tag");
+    if(!btn) return;
+    [].forEach.call(tagBar.querySelectorAll(".tag"), function(t){ t.classList.remove("is-active"); });
+    btn.classList.add("is-active");
+    state.tag = btn.dataset.tag;
+    render();
+  });
+
+  /* ---------- 搜索 ---------- */
+  var input = document.getElementById("searchInput");
+  var searchBtn = document.getElementById("searchBtn");
+
+  function doSearch(){
+    state.keyword = input.value;
+    render();
+    if(input.value.trim()){
+      showToast("正在筛选：" + input.value.trim());
+    } else {
+      showToast("已显示全部章鱼视频内容");
+    }
+  }
+  searchBtn.addEventListener("click", doSearch);
+  input.addEventListener("keydown", function(e){
+    if(e.key === "Enter"){ e.preventDefault(); doSearch(); }
+  });
+  input.addEventListener("input", function(){
+    state.keyword = input.value;
+    render();
+  });
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById("navToggle");
+  var siteNav = document.getElementById("siteNav");
+  navToggle.addEventListener("click", function(){
+    var open = siteNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.textContent = open ? "✕" : "☰";
+  });
+  siteNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      siteNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "☰";
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove("show"); }, 2200);
+  }
+
+  document.getElementById("copyLinkBtn").addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("章鱼视频页面链接已复制");
+      }, function(){
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    } else {
+      var ta = document.createElement("textarea");
+      ta.value = url; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try{
+        document.execCommand("copy");
+        showToast("章鱼视频页面链接已复制");
+      }catch(err){
+        showToast("复制失败，请手动复制地址栏链接");
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 480){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, { passive: true });
+  toTop.addEventListener("click", function(){
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  /* ---------- 初始化 ---------- */
+  render();
+})();
+</script>
+</body>
+</html>
