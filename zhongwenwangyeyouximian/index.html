@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文网页游戏_免下载在线游戏平台_精品网页游戏推荐</title>
+<meta name="description" content="中文网页游戏平台，收录策略、休闲、合作、竞速等免下载在线游戏，支持浏览器直接游玩，提供新游推荐、攻略资讯与玩家社区交流。">
+<meta name="keywords" content="中文网页游戏,在线游戏,免下载游戏,网页游戏平台,精品网页游戏">
+<meta name="author" content="中文网页游戏">
+<meta property="og:title" content="中文网页游戏_免下载在线游戏平台_精品网页游戏推荐">
+<meta property="og:description" content="中文网页游戏平台，免下载即点即玩，收录策略、休闲、合作等精品在线游戏。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.zhongwenwlyx.com/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231b3a67'/><text x='50' y='68' font-size='58' text-anchor='middle' fill='%23e9b94a'>游</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "中文网页游戏",
+  "url": "https://www.zhongwenwlyx.com/",
+  "description": "中文网页游戏平台，免下载在线游戏与精品网页游戏推荐。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zhongwenwlyx.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --ink:#12263a;
+  --ink-2:#1b3a67;
+  --ink-3:#2c5488;
+  --accent:#e9b94a;
+  --accent-2:#f6d680;
+  --teal:#1f7a8c;
+  --paper:#f4f7fb;
+  --card:#ffffff;
+  --line:#dbe4ee;
+  --muted:#5a6d80;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(18,38,58,.08);
+  --shadow-hover:0 14px 38px rgba(18,38,58,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink-2);text-decoration:none}
+a:hover{color:var(--teal)}
+button{font:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.5px}
+h1{font-size:clamp(1.6rem,4.2vw,2.7rem)}
+h2{font-size:clamp(1.3rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+.container{width:min(1160px,92vw);margin-inline:auto}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(18,38,58,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.18rem;font-weight:800;color:#fff;letter-spacing:1px;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:var(--ink);display:grid;place-items:center;font-weight:900;font-size:1rem;
+}
+.nav-toggle{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.35rem .7rem;font-size:1.1rem;line-height:1;
+}
+.nav-links{display:flex;gap:.25rem;align-items:center}
+.nav-links a{
+  color:#cddcec;padding:.5rem .85rem;border-radius:10px;font-size:.94rem;
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(233,185,74,.16);color:var(--accent-2)}
+.nav-links a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:64px;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:rgba(18,38,58,.98);
+    padding:.5rem 4vw 1rem;
+    border-bottom:1px solid rgba(255,255,255,.1);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.8rem .5rem;border-bottom:1px solid rgba(255,255,255,.06)}
+}
+
+/* ---------- 首屏 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 85% -10%,rgba(31,122,140,.55),transparent 60%),
+    linear-gradient(160deg,#12263a 0%,#1b3a67 58%,#2c5488 100%);
+  color:#eaf1f9;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 0 0;height:120px;
+  background:linear-gradient(to top,var(--paper),transparent);
+  pointer-events:none;
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{color:#fff;margin-bottom:.5em}
+.hero h1 span{color:var(--accent-2)}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#c8d8e9;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.hero-tags li{
+  font-size:.85rem;padding:.3rem .8rem;border-radius:999px;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);color:#dfe9f4;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#1a2c40;box-shadow:0 8px 22px rgba(233,185,74,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(233,185,74,.45);color:#1a2c40}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#eaf1f9}
+.btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.14)}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem 1.1rem;
+  background:linear-gradient(to top,rgba(8,18,30,.88),transparent);
+  font-size:.85rem;color:#dbe7f3;
+}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+
+/* ---------- 通用板块 ---------- */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.section-head{max-width:720px;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:2px;
+  color:var(--teal);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{color:var(--muted);margin-bottom:0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- 游戏卡片 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.88rem;color:var(--ink-2);
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--ink-3);color:var(--ink-3)}
+.chip[aria-pressed="true"]{background:var(--ink-2);color:#fff;border-color:var(--ink-2);box-shadow:0 6px 16px rgba(27,58,103,.25)}
+.chip:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.game-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.4rem}
+.game-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.game-card:hover,.game-card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9cde3}
+.game-card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde6f0}
+.game-card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.game-card:hover figure img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;font-size:.72rem;font-weight:700;
+  padding:.2rem .6rem;border-radius:8px;background:rgba(18,38,58,.82);color:var(--accent-2);
+  backdrop-filter:blur(4px);letter-spacing:.5px;
+}
+.game-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.game-body h3{margin-bottom:.35em;font-size:1.06rem}
+.game-body .desc{font-size:.9rem;color:var(--muted);flex:1;margin-bottom:.9rem}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--muted)}
+.stars{color:var(--accent);letter-spacing:1px;font-size:.85rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.85rem}
+.icon-btn{
+  flex:1;border:1px solid var(--line);background:#f8fafd;border-radius:10px;
+  padding:.42rem .5rem;font-size:.84rem;color:var(--ink-2);
+  display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  transition:all .2s;
+}
+.icon-btn:hover{background:var(--ink-2);border-color:var(--ink-2);color:#fff}
+.icon-btn.active{background:#eef4fb;border-color:var(--ink-3);color:var(--ink-3);font-weight:700}
+.icon-btn.liked{background:#fff3f0;border-color:#e0674a;color:#c94b2c;font-weight:700}
+.icon-btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ---------- 特色/资讯 ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.3rem}
+.feature{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);
+  border-radius:12px;padding:1.3rem 1.25rem;transition:transform .25s,box-shadow .25s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature h3{font-size:1.05rem;margin-bottom:.4em}
+.feature p{font-size:.92rem;color:var(--muted);margin:0}
+
+.news-layout{display:grid;grid-template-columns:1.4fr .9fr;gap:1.6rem}
+@media (max-width:880px){.news-layout{grid-template-columns:1fr}}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.2rem;display:grid;grid-template-columns:92px 1fr;gap:1rem;align-items:center;
+  margin-bottom:1rem;transition:border-color .25s,transform .25s;
+}
+.news-item:hover{border-color:#b9cde3;transform:translateX(4px)}
+.news-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.news-item h3{font-size:1rem;margin-bottom:.25em}
+.news-item p{font-size:.88rem;color:var(--muted);margin:0}
+.news-date{font-size:.78rem;color:var(--teal);font-weight:700;letter-spacing:.5px}
+.side-box{
+  background:linear-gradient(160deg,#1b3a67,#12263a);color:#dfe9f4;
+  border-radius:var(--radius);padding:1.5rem 1.4rem;
+}
+.side-box h3{color:var(--accent-2);font-size:1.05rem}
+.side-box ul li{
+  padding:.6rem 0;border-bottom:1px dashed rgba(255,255,255,.16);
+  font-size:.9rem;display:flex;justify-content:space-between;gap:.8rem;color:#c8d8e9;
+}
+.side-box ul li:last-child{border-bottom:0}
+.side-box ul li span{color:var(--accent);font-size:.82rem;white-space:nowrap}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;
+  padding:1rem 1.15rem;font-weight:700;font-size:.98rem;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q::after{content:"＋";color:var(--teal);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q::after{content:"－";transform:rotate(180deg)}
+.faq-q:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{padding:0 1.15rem 1.1rem;margin:0;font-size:.92rem;color:var(--muted)}
+.faq-item.open .faq-a{max-height:340px}
+
+/* ---------- 页脚 ---------- */
+.site-footer{background:#0f2134;color:#a9bdd2;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+@media (max-width:780px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7em}
+.site-footer p,.site-footer a{font-size:.88rem;color:#a9bdd2}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-links li{margin-bottom:.45rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#7e94ab;
+}
+
+/* ---------- 浮动工具 ---------- */
+.to-top{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(16px,4vw,32px);
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--ink-2);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(18,38,58,.35);
+  opacity:0;visibility:hidden;transform:translateY(12px);transition:all .3s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--teal)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:rgba(18,38,58,.95);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;visibility:hidden;transition:all .3s;z-index:80;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a href="#top" class="logo" aria-label="中文网页游戏 首页">
+      <span class="logo-mark" aria-hidden="true">游</span>中文网页游戏
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav id="navLinks" aria-label="主导航">
+      <ul class="nav-links">
+        <li><a href="#games">游戏库</a></li>
+        <li><a href="#features">平台特点</a></li>
+        <li><a href="#news">资讯攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <h1 id="heroTitle">中文网页游戏，<span>免下载即点即玩</span></h1>
+        <p class="hero-lead">中文网页游戏平台专注浏览器端在线游戏体验，收录策略经营、休闲解谜、多人合作与竞速竞技等精品网页游戏。无需安装客户端，打开网页即可进入战场，跨设备同步进度，随时随地续上上一局。</p>
+        <ul class="hero-tags">
+          <li>免下载</li>
+          <li>浏览器直玩</li>
+          <li>多端同步</li>
+          <li>每日新游</li>
+          <li>中文界面</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#games">进入游戏库</a>
+          <a class="btn btn-ghost" href="#features">了解平台</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1000&q=70" alt="中文网页游戏平台首页展示的多款在线游戏画面" loading="lazy" width="1000" height="640">
+        <figcaption>浏览器即开即玩的在线游戏体验，覆盖策略、休闲与竞技多个品类。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 游戏库 -->
+  <section id="games" aria-labelledby="gamesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GAME LIBRARY</span>
+        <h2 id="gamesTitle">精选中文网页游戏</h2>
+        <p>以下游戏均为免下载在线游戏，按类型筛选可快速定位你感兴趣的作品。所有条目均支持收藏与点赞，喜欢的作品记得标记。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="游戏类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="strategy" aria-pressed="false">策略经营</button>
+        <button class="chip" data-filter="casual" aria-pressed="false">休闲解谜</button>
+        <button class="chip" data-filter="coop" aria-pressed="false">多人合作</button>
+        <button class="chip" data-filter="racing" aria-pressed="false">竞速竞技</button>
+      </div>
+
+      <div class="game-grid" id="gameGrid">
+
+        <article class="game-card" data-cat="strategy">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=70" alt="策略经营类中文网页游戏《星港筑梦》的城市建设界面" loading="lazy" width="600" height="375">
+            <span class="badge">热门</span>
+          </figure>
+          <div class="game-body">
+            <h3>星港筑梦</h3>
+            <p class="desc">在浏览器里经营一座太空港城市，规划航道、调配资源，平衡人口与产能，每一局都有不同的发展路线。</p>
+            <div class="meta-row"><span class="stars" aria-label="评分 4.8 分">★★★★★</span><span>策略经营</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-likes="1286">👍 点赞 <b>1286</b></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card" data-cat="casual">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=600&q=70" alt="休闲解谜网页游戏《方寸迷宫》的关卡画面" loading="lazy" width="600" height="375">
+            <span class="badge">新游</span>
+          </figure>
+          <div class="game-body">
+            <h3>方寸迷宫</h3>
+            <p class="desc">三分钟一局的轻量解谜，旋转方块连通路径，关卡循序渐进，适合碎片时间放松。</p>
+            <div class="meta-row"><span class="stars" aria-label="评分 4.6 分">★★★★★</span><span>休闲解谜</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-likes="742">👍 点赞 <b>742</b></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card" data-cat="coop">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=70" alt="多人合作网页游戏《双生灯塔》的协作关卡场景" loading="lazy" width="600" height="375">
+            <span class="badge">多人</span>
+          </figure>
+          <div class="game-body">
+            <h3>双生灯塔</h3>
+            <p class="desc">两名玩家分工操控灯塔光束与迷雾中的船只，用语言协作完成航线引导，默契决定成败。</p>
+            <div class="meta-row"><span class="stars" aria-label="评分 4.5 分">★★★★★</span><span>多人合作</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-likes="513">👍 点赞 <b>513</b></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card" data-cat="racing">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="竞速竞技网页游戏《云端赛道》的山路追逐画面" loading="lazy" width="600" height="375">
+            <span class="badge">竞技</span>
+          </figure>
+          <div class="game-body">
+            <h3>云端赛道</h3>
+            <p class="desc">轻量化竞速体验，键盘即可完赛，包含计时赛与在线对抗房，支持排行榜挑战。</p>
+            <div class="meta-row"><span class="stars" aria-label="评分 4.4 分">★★★★☆</span><span>竞速竞技</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-likes="398">👍 点赞 <b>398</b></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card" data-cat="strategy">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=70" alt="策略经营网页游戏《商路万里》的贸易路线规划界面" loading="lazy" width="600" height="375">
+            <span class="badge">经营</span>
+          </figure>
+          <div class="game-body">
+            <h3>商路万里</h3>
+            <p class="desc">从一间小铺起步，跨城贸易、组建商队、应对行情波动，在浏览器中经营属于自己的商业版图。</p>
+            <div class="meta-row"><span class="stars" aria-label="评分 4.7 分">★★★★★</span><span>策略经营</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-likes="964">👍 点赞 <b>964</b></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card" data-cat="casual">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1614680376593-902f74cf0d41?auto=format&fit=crop&w=600&q=70" alt="休闲解谜网页游戏《纸间折光》的折纸光线装置" loading="lazy" width="600" height="375">
+            <span class="badge">放松</span>
+          </figure>
+          <div class="game-body">
+            <h3>纸间折光</h3>
+            <p class="desc">折叠纸面改变光路，让光束抵达终点。画面柔和、节奏舒缓，适合下班后的几分钟陪伴。</p>
+            <div class="meta-row"><span class="stars" aria-label="评分 4.5 分">★★★★☆</span><span>休闲解谜</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-likes="655">👍 点赞 <b>655</b></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card" data-cat="coop">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=600&q=70" alt="多人合作网页游戏《夜航补给线》的团队任务界面" loading="lazy" width="600" height="375">
+            <span class="badge">组队</span>
+          </figure>
+          <div class="game-body">
+            <h3>夜航补给线</h3>
+            <p class="desc">四人在线分工完成补给任务，遇到突发状况需要互相提醒，语音或文字沟通都能顺利开局。</p>
+            <div class="meta-row"><span class="stars" aria-label="评分 4.3 分">★★★★☆</span><span>多人合作</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-likes="287">👍 点赞 <b>287</b></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card" data-cat="racing">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=600&q=70" alt="竞速竞技网页游戏《荧光飞跃》的霓虹赛道画面" loading="lazy" width="600" height="375">
+            <span class="badge">在线对抗</span>
+          </figure>
+          <div class="game-body">
+            <h3>荧光飞跃</h3>
+            <p class="desc">霓虹风格的高速穿越赛，掌握加速与漂移节奏，在短局对抗中冲击个人最好成绩。</p>
+            <div class="meta-row"><span class="stars" aria-label="评分 4.2 分">★★★★☆</span><span>竞速竞技</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-likes="476">👍 点赞 <b>476</b></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">当前分类下暂时没有匹配的游戏，试试切换其他类型。</p>
+    </div>
+  </section>
+
+  <!-- 平台特点 -->
+  <section id="features" class="section-alt" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">WHY US</span>
+        <h2 id="featuresTitle">为什么选择中文网页游戏</h2>
+        <p>我们相信在线游戏的乐趣不该被下载、安装和配置阻挡。中文网页游戏从体验链路出发，把打开即玩的体验做到更顺。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature">
+          <h3>免下载直达</h3>
+          <p>无需等待安装包，点击链接即可进入游戏。浏览器端运行，老旧设备也能找到合适的轻量作品。</p>
+        </article>
+        <article class="feature">
+          <h3>全中文界面</h3>
+          <p>从游戏内的提示文本到平台的操作说明，均以中文完整呈现，降低理解门槛，新手也能快速上手。</p>
+        </article>
+        <article class="feature">
+          <h3>跨设备续玩</h3>
+          <p>账号进度云端保存，手机、平板、电脑切换时无需重复开局，碎片化时间也能连贯体验。</p>
+        </article>
+        <article class="feature">
+          <h3>内容持续更新</h3>
+          <p>每周整理新上线作品与版本改动，配合攻略与玩法解析，帮玩家判断哪些网页游戏值得投入时间。</p>
+        </article>
+        <article class="feature">
+          <h3>轻量性能优化</h3>
+          <p>页面与游戏资源按需加载，弱网环境也能流畅运行，减少等待与卡顿带来的中断感。</p>
+        </article>
+        <article class="feature">
+          <h3>社区氛围友好</h3>
+          <p>鼓励真诚讨论与攻略分享，举报与反馈渠道畅通，让中文网页游戏社区保持清爽可读。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯攻略 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NEWS &amp; GUIDES</span>
+        <h2 id="newsTitle">网页游戏资讯与玩法解析</h2>
+        <p>关于中文网页游戏的最新动向、版本更新与实用技巧，帮助你把有限的游戏时间花在更有意思的内容上。</p>
+      </div>
+      <div class="news-layout">
+        <div>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=300&q=70" alt="策略经营类网页游戏新版本更新的界面截图" loading="lazy" width="300" height="225">
+            <div>
+              <span class="news-date">2026.12.18</span>
+              <h3>《星港筑梦》冬季版本上线：新增两条星际货运航线</h3>
+              <p>本次更新带来更灵活的物流调度机制，并调整了早期资源紧张的节奏，新手开局体验更平顺。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=300&q=70" alt="休闲解谜网页游戏的关卡设计说明配图" loading="lazy" width="300" height="225">
+            <div>
+              <span class="news-date">2026.12.12</span>
+              <h3>轻量解谜为何适合网页端：从《方寸迷宫》谈节奏设计</h3>
+              <p>单局时长控制在三分钟内，是网页游戏中留存表现较好的设计方式，也更契合浏览器使用场景。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=300&q=70" alt="多人合作网页游戏的组队沟通方式示意图" loading="lazy" width="300" height="225">
+            <div>
+              <span class="news-date">2026.12.05</span>
+              <h3>多人合作网页游戏组队指南：怎样快速找到合适队友</h3>
+              <p>从房间码到好友快捷邀请，我们整理了中文网页游戏中常见的组队方式与沟通建议。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&w=300&q=70" alt="浏览器端竞速游戏的操作键位与手感调校示意" loading="lazy" width="300" height="225">
+            <div>
+              <span class="news-date">2026.11.27</span>
+              <h3>键盘也能跑出好成绩：网页竞速游戏的操作调校思路</h3>
+              <p>简述加速时机、漂移手感与帧率稳定之间的关系，帮助玩家在浏览器环境里获得更稳的比赛体验。</p>
+            </div>
+          </article>
+        </div>
+        <aside class="side-box" aria-label="本周网页游戏热度榜">
+          <h3>本周热度榜</h3>
+          <ul>
+            <li><span>1</span> 星港筑梦 <span>1286 赞</span></li>
+            <li><span>2</span> 商路万里 <span>964 赞</span></li>
+            <li><span>3</span> 方寸迷宫 <span>742 赞</span></li>
+            <li><span>4</span> 纸间折光 <span>655 赞</span></li>
+            <li><span>5</span> 双生灯塔 <span>513 赞</span></li>
+            <li><span>6</span> 云端赛道 <span>398 赞</span></li>
+          </ul>
+          <p style="margin-top:1rem;font-size:.86rem;color:#a9c0d6">榜单依据收藏、点赞与在线时长综合排序，每周更新一次。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 常见问题 -->
+  <section id="faq" class="section-alt" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于中文网页游戏的常见问题</h2>
+        <p>第一次接触在线网页游戏？以下问答覆盖了畅玩前最常被问到的事项。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">玩网页游戏真的不需要下载吗？</button>
+          <div class="faq-a"><p>是的。中文网页游戏直接在浏览器中运行，只要网络通畅、浏览器版本较新即可开始，不需要额外安装客户端或插件。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上能玩这些网页游戏吗？</button>
+          <div class="faq-a"><p>大部分作品支持移动端触屏操作，页面也会按屏幕宽度自适应排版。少数侧重于键盘操作的作品，建议在电脑或搭配外接键盘体验更完整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">游戏进度会保存吗？</button>
+          <div class="faq-a"><p>登录账号后，进度会同步保存到云端，换设备继续游玩不会丢失；未登录状态下部分游戏会保存在本地浏览器中，清理缓存可能影响记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">游玩时需要付费吗？</button>
+          <div class="faq-a"><p>平台收录的中文网页游戏均可免费进入，部分作品提供可选的外观或便利道具，不影响核心玩法，是否使用完全自愿。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">遇到卡顿或无法进入怎么办？</button>
+          <div class="faq-a"><p>建议先刷新页面并确认网络状态，再尝试更换浏览器或关闭占用资源的标签页。若问题依旧，可通过页面底部邮箱反馈具体游戏名称与现象。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于我们 -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于中文网页游戏平台</h2>
+      </div>
+      <p>中文网页游戏平台专注于浏览器端游戏的整理与推荐。我们相信，好的在线游戏不该被安装流程和复杂配置拦在门外。平台团队持续筛选玩法完整、界面清晰、运行稳定的中文网页游戏，并按类型、节奏与协作方式做结构化整理，让不同需求的玩家都能在几分钟内找到合适的选择。</p>
+      <p>在内容层面，我们坚持每一条推荐都附带可读的玩法说明与更新记录；在体验层面，我们关注页面加载速度、移动端排版与操作反馈，尽量把技术细节藏在后面，把游戏本身推到前面。无论你偏好慢节奏的策略经营，还是喜欢一局三分钟的休闲解谜，中文网页游戏都希望成为你随手可用的游戏入口。</p>
+      <p>平台仍在持续扩充游戏库，欢迎通过下方邮箱提交你想看到的中文网页游戏作品或改进建议。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>中文网页游戏</h3>
+        <p>免下载、跨设备、全中文界面的在线游戏平台。收录策略经营、休闲解谜、多人合作与竞速竞技等精品网页游戏，打开浏览器即刻开局。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul class="footer-links">
+          <li><a href="#games">游戏库</a></li>
+          <li><a href="#features">平台特点</a></li>
+          <li><a href="#news">资讯攻略</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul class="footer-links">
+          <li><a href="mailto:hello@zhongwenwlyx.com">hello@zhongwenwlyx.com</a></li>
+          <li>合作与内容投稿</li>
+          <li>问题反馈与举报</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中文网页游戏 · 保留所有权利</span>
+      <span>在线游戏体验 · 响应式设计 · 更新于 2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var links = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* 分类筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.game-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.dataset.likes, 10);
+      var numEl = btn.querySelector('b');
+      var liked = btn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      numEl.textContent = count;
+      btn.dataset.likes = liked ? count : count;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
